@@ -1002,6 +1002,9 @@
     <collection4030>Summer Accessories</collection4030>
     <avail4030>Available Now!</avail4030>
 
+    <collection4031>Trick-or-Treat Baskets</collection4031>
+    <avail4031>Available Now!</avail4031>
+
     
   </copy>
   
@@ -1417,6 +1420,8 @@
       <collection id="4029" icon="16094" color="132" currencySupport="1"/>
 
       <collection id="4030" icon="16060" color="119" currencySupport="1"/>
+
+      <collection id="4031" icon="16023" color="30" currencySupport="1"/>
       
     </collections>
     
