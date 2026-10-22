@@ -173,6 +173,8 @@
         <keyframe number="92" frequency="1" win="true"/>
       </keyframes>
     </hotspot>
+    <hotspot tags="Meadow_Masquerade2012" id="27738" x="1290" y="1020" setVelvetRope="0" shared="false" clientTrigger="1" clientParm="0" refresh="5" playType="keyframe" itemEventId="0" tagId="13"/>
+    <hotspot tags="Meadow_Masquerade2012" id="27681" x="794" y="606" setVelvetRope="0" shared="false" serverParm="1" clientTrigger="7" clientParm="4" refresh="2" playType="keyframe" itemEventId="0" snapTargetPos="0" tagId="9"/>
   </hotspots>
   
   
