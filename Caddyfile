@@ -8,3 +8,31 @@ redir /franchise/fairies/pixie-hollow/create/ /create.html permanent
 redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
 
 file_server
+
+@swf {
+        path *.swf
+}
+
+header @swf {
+        Content-Type application/x-shockwave-flash
+        Cache-Control "public, max-age=31536000, immutable"
+}
+
+@xml_versioned {
+        path *.xml
+        query version=*
+}
+header @xml_versioned Cache-Control "public, max-age=31536000, immutable"
+
+@xml_cachebust {
+        path *.xml
+        query cachebust=*
+}
+header @xml_cachebust Cache-Control "public, max-age=31536000, immutable"
+
+@xml_unversioned {
+        path *.xml
+        not query version=*
+        not query cachebust=*
+}
+header @xml_unversioned Cache-Control "public, max-age=86400"
