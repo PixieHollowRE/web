@@ -1421,7 +1421,7 @@
 
       <collection id="4030" icon="16060" color="119" currencySupport="1"/>
 
-      <collection id="4031" icon="16023" color="30" currencySupport="1"/>
+      {{ if eq (now.Format "01") "10" }}<collection id="4031" icon="16023" color="30" currencySupport="1"/>{{ end }}
       
     </collections>
     

@@ -7,7 +7,10 @@ reverse_proxy /commerce/* 127.0.0.1:8013
 redir /franchise/fairies/pixie-hollow/create/ /create.html permanent
 redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
 
-templates /xml/environ.xml {
+@templated_xml {
+        path /xml/environ.xml /xml/panels/shopPanel.xml
+}
+templates @templated_xml {
         mime text/xml application/xml text/plain
 }
 file_server
@@ -23,19 +26,27 @@ header @swf {
 
 @xml_versioned {
         path *.xml
+        not path /xml/panels/shopPanel.xml
         query version=*
 }
 header @xml_versioned Cache-Control "public, max-age=31536000, immutable"
 
 @xml_cachebust {
         path *.xml
+        not path /xml/panels/shopPanel.xml
         query cachebust=*
 }
 header @xml_cachebust Cache-Control "public, max-age=31536000, immutable"
 
 @xml_unversioned {
         path *.xml
+        not path /xml/panels/shopPanel.xml
         not query version=*
         not query cachebust=*
 }
 header @xml_unversioned Cache-Control "public, max-age=86400"
+
+@shop_panel {
+        path /xml/panels/shopPanel.xml
+}
+header @shop_panel Cache-Control "public, max-age=3600"
