@@ -7,6 +7,9 @@ reverse_proxy /commerce/* 127.0.0.1:8013
 redir /franchise/fairies/pixie-hollow/create/ /create.html permanent
 redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
 
+templates /xml/environ.xml {
+        mime text/xml application/xml text/plain
+}
 file_server
 
 @swf {

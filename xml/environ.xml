@@ -3,7 +3,7 @@
 	<siteCode>US.EN.PIX</siteCode>
 	<showVersion>false</showVersion>
 	<securityPolicyPort>843</securityPolicyPort>
-	<host>157.90.159.28</host>
+	<host>{{ if eq .Req.Host "pixie-hollow.sunrise.games" }}157.90.159.28{{ else }}127.0.0.1{{ end }}</host>
 	<port>8012</port>
 	<cdnPath>/franchise/fairies/pixie-hollow/</cdnPath>
 	<assetURL>http://a.dolimg.com/pixiehollow/game/</assetURL>
