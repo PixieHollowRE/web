@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<data>
+<offer name="PH1W" term="Weekly" description="WEEKLY: $1.99 per week, recurring weekly" product="fairies" number="1"></offer>
+<offer name="PH1M" term="Monthly" description="MONTHLY: $5.95 per month, recurring monthly" product="fairies" number="1"></offer>
+<offer name="PH6M" term="Semi-Annual" description="SEMI-ANNUAL: $29.95 for 6 months, recurring every 6 months" number="1"></offer>
+<offer name="PH1Y" term="Annual" description="ANNUAL: $57.95 for 12 months, recurring annually" product="fairies" number="1"></offer>
+<offer id="PH50D3" name="PH50D3" term="" description="$3.00 for 50 Pixie Diamonds" product="PP_PIX_MTX" number="50" def="PpPixMx050D0300"></offer>
+<offer id="PH115D7" name="PH115D7" term="" description="$7.00 for 115 Pixie Diamonds" product="PP_PIX_MTX" number="115" def="PpPixMx115D0700"></offer>
+<offer id="PH250D15" name="PH250D15" term="" description="$15.00 for 250 Pixie Diamonds" product="PP_PIX_MTX" number="250" def="PpPixMx250D1500"></offer>
+<offer id="PH585D35" name="PH585D35" term="" description="$35.00 for 585 Pixie Diamonds" product="PP_PIX_MTX" number="585" def="PpPixMx585D3500"></offer>
+<offer id="PH50D3" name="PH100D3" term="" description="$3.00 for 100 Pixie Diamonds" product="PP_PIX_MTX" number="100" def="PpPixMx050D0300"></offer>
+<offer id="PH115D7" name="PH230D7" term="" description="$7.00 for 230 Pixie Diamonds" product="PP_PIX_MTX" number="230" def="PpPixMx115D0700"></offer>
+<offer id="PH250D15" name="PH500D15" term="" description="$15.00 for 500 Pixie Diamonds" product="PP_PIX_MTX" number="500" def="PpPixMx250D1500"></offer>
+<offer id="PH585D35" name="PH1170D35" term="" description="$35.00 for 1170 Pixie Diamonds" product="PP_PIX_MTX" number="1170" def="PpPixMx585D3500"></offer>
+<offer id="PH40D3" name="PH40D3" term="" description="$3.00 for 40 Pixie Diamonds" product="PP_PIX_MTX" number="40" def="PpPixMx040D0300"></offer>
+<offer id="PH90D7" name="PH90D7" term="" description="$7.00 for 90 Pixie Diamonds" product="PP_PIX_MTX" number="90" def="PpPixMx090D0700"></offer>
+<offer id="PH200D15" name="PH200D15" term="" description="$15.00 for 200 Pixie Diamonds" product="PP_PIX_MTX" number="200" def="PpPixMx200D1500"></offer>
+<offer id="PH450D35" name="PH450D35" term="" description="$35.00 for 450 Pixie Diamonds" product="PP_PIX_MTX" number="450" def="PpPixMx450D3500"></offer>
+<offer id="PH25D3" name="PH25D3" term="" description="$3.00 for 25 Pixie Diamonds" product="PP_PIX_MTX" number="25" def="PpPixMx025D0300"></offer>
+<offer id="PH60D7" name="PH60D7" term="" description="$7.00 for 60 Pixie Diamonds" product="PP_PIX_MTX" number="60" def="PpPixMx060D0700"></offer>
+<offer id="PH130D15" name="PH130D15" term="" description="$15.00 for 130 Pixie Diamonds" product="PP_PIX_MTX" number="130" def="PpPixMx130D1500"></offer>
+<offer id="PH300D35" name="PH300D35" term="" description="$35.00 for 300 Pixie Diamonds" product="PP_PIX_MTX" number="300" def="PpPixMx300D3500"></offer>
+<offer id="PH20D3" name="PH20D3" term="" description="$3.00 for 20 Pixie Diamonds" product="PP_PIX_MTX" number="20" def="PpPixMx020D0300"></offer>
+<offer id="PH45D7" name="PH45D7" term="" description="$7.00 for 45 Pixie Diamonds" product="PP_PIX_MTX" number="45" def="PpPixMx045D0700"></offer>
+<offer id="PH100D15" name="PH100D15" term="" description="$15.00 for 100 Pixie Diamonds" product="PP_PIX_MTX" number="100" def="PpPixMx100D1500"></offer>
+<offer id="PH235D35" name="PH235D35" term="" description="$35.00 for 235 Pixie Diamonds" product="PP_PIX_MTX" number="235" def="PpPixMx235D3500"></offer>
+<offer id="PH17D3" name="PH17D3" term="" description="$3.00 for 17 Pixie Diamonds" product="PP_PIX_MTX" number="17" def="PpPixMx017D0300"></offer>
+<offer id="PH40D7" name="PH40D7" term="" description="$7.00 for 40 Pixie Diamonds" product="PP_PIX_MTX" number="40" def="PpPixMx040D0700"></offer>
+<offer id="PH85D15" name="PH85D15" term="" description="$15.00 for 85 Pixie Diamonds" product="PP_PIX_MTX" number="85" def="PpPixMx085D1500"></offer>
+<offer id="PH195D35" name="PH195D35" term="" description="$35.00 for 195 Pixie Diamonds" product="PP_PIX_MTX" number="195" def="PpPixMx195D3500"></offer>
+<offer id="PH15D3" name="PH15D3" term="" description="$3.00 for 15 Pixie Diamonds" product="PP_PIX_MTX" number="15" def="PpPixMx015D0300"></offer>
+<offer id="PH35D7" name="PH35D7" term="" description="$7.00 for 35 Pixie Diamonds" product="PP_PIX_MTX" number="35" def="PpPixMx035D0700"></offer>
+<offer id="PH75D15" name="PH75D15" term="" description="$15.00 for 75 Pixie Diamonds" product="PP_PIX_MTX" number="75" def="PpPixMx075D1500"></offer>
+<offer id="PH175D35" name="PH175D35" term="" description="$35.00 for 175 Pixie Diamonds" product="PP_PIX_MTX" number="175" def="PpPixMx175D3500"></offer>
+<offer id="PH80D7" name="PH80D7" term="" description="$7.00 for 80 Pixie Diamonds" product="PP_PIX_MTX" number="80" def="PpPixMx080D0700"></offer>
+<offer id="PH190D15" name="PH190D15" term="" description="$15.00 for 190 Pixie Diamonds" product="PP_PIX_MTX" number="190" def="PpPixMx190D1500"></offer>
+<offer id="PH750D35" name="PH750D35" term="" description="$35.00 for 750 Pixie Diamonds" product="PP_PIX_MTX" number="750" def="PpPixMx750D3500"></offer>
+<offer id="PH80D350" name="PH80D350" term="" description="$3.50 for 80 Pixie Diamonds" product="PP_PIX_MTX" number="80" def="PpPixMx080D0350"></offer>
+<offer id="PH190D750" name="PH190D750" term="" description="$7.50 for 190 Pixie Diamonds" product="PP_PIX_MTX" number="190" def="PpPixMx190D0750"></offer>
+<offer id="PH750D1750" name="PH750D1750" term="" description="$17.50 for 750 Pixie Diamonds" product="PP_PIX_MTX" number="750" def="PpPixMx750D1750"></offer>
+<offer id="PH160D7" name="PH160D7" term="" description="$7.00 for 160 Pixie Diamonds" product="PP_PIX_MTX" number="160" def="PpPixMx160D0700"></offer>
+<offer id="PH380D15" name="PH380D15" term="" description="$15.00 for 380 Pixie Diamonds" product="PP_PIX_MTX" number="380" def="PpPixMx380D1500"></offer>
+<offer id="PH1500D35" name="PH1500D35" term="" description="$35.00 for 1500 Pixie Diamonds" product="PP_PIX_MTX" number="1500" def="PpPixMx1500D350"></offer>
+</data>

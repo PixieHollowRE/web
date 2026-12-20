@@ -21,20 +21,20 @@
 		<getTermsOfUseText>/dxd/flashAPI/getTermsOfUseText</getTermsOfUseText>
 		<logout>/dxd/flashAPI/logout</logout>
 		<!-- purchasing -->
-		<creditCardValidation>https://register.go.com/dxd/validation/authorize</creditCardValidation>
-		<lookupSubscriptions>https://register.go.com/commerce/flashapi/lookupSubscriptions</lookupSubscriptions>
-		<lookupOffers>https://register.go.com/commerce/flashapi/lookupOffers</lookupOffers>
-		<lookupOrders>https://register.go.com/commerce/flashapi/lookupOrders</lookupOrders>
-	    <purchaseOffer>https://register.go.com/commerce/flashapi/purchaseOffer</purchaseOffer>
-	    <validatePaymentAccount>https://register.go.com/commerce/flashapi/validatePaymentAccount</validatePaymentAccount>
-	    <lookupPaymentAccounts>https://register.go.com/commerce/flashapi/lookupPaymentAccounts</lookupPaymentAccounts>
-	    <lookupShippingAddresses>https://register.go.com/commerce/flashapi/lookupShippingAddresses</lookupShippingAddresses>
-	    <updateShippingAddressOnSubscription>https://register.go.com/commerce/flashapi/updateShippingAddressOnSubscription</updateShippingAddressOnSubscription>
-	    <updatePaymentAccountOnSubscription>https://register.go.com/commerce/flashapi/updatePaymentAccountOnSubscription</updatePaymentAccountOnSubscription>
+		<creditCardValidation>/dxd/validation/authorize</creditCardValidation>
+		<lookupSubscriptions>/commerce/flashapi/lookupSubscriptions</lookupSubscriptions>
+		<lookupOffers>/commerce/flashapi/lookupOffers</lookupOffers>
+		<lookupOrders>/commerce/flashapi/lookupOrders</lookupOrders>
+	    <purchaseOffer>/commerce/flashapi/purchaseOffer</purchaseOffer>
+	    <validatePaymentAccount>/commerce/flashapi/validatePaymentAccount</validatePaymentAccount>
+	    <lookupPaymentAccounts>/commerce/flashapi/lookupPaymentAccounts</lookupPaymentAccounts>
+	    <lookupShippingAddresses>/commerce/flashapi/lookupShippingAddresses</lookupShippingAddresses>
+	    <updateShippingAddressOnSubscription>/commerce/flashapi/updateShippingAddressOnSubscription</updateShippingAddressOnSubscription>
+	    <updatePaymentAccountOnSubscription>/commerce/flashapi/updatePaymentAccountOnSubscription</updatePaymentAccountOnSubscription>
 	    <paypal>/dxd/paypal/redirect</paypal>
 		<paypalSuccessDestination>http://www.google.com</paypalSuccessDestination>
 	    <paypalErrorDestination>http://www.espn.go.com</paypalErrorDestination>
-		<disableAutoRenew>https://register.go.com/commerce/flashapi/disableAutoRenew</disableAutoRenew>
+		<disableAutoRenew>/commerce/flashapi/disableAutoRenew</disableAutoRenew>
 	    <!-- /purchasing -->
 		<!-- whoami service -->
 		<whoami>/fairies/api/WhoAmIRequest</whoami>

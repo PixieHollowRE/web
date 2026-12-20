@@ -13,6 +13,15 @@ redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
 templates @templated_xml {
         mime text/xml application/xml text/plain
 }
+@acctmgmt {
+        path /fairies/pixie-hollow/membership/boot_main_app.xml /fairies/pixie-hollow/membership/registration.xml /fairies/pixie-hollow/membership/states.xml /fairies/pixie-hollow/membership/countries.xml /fairies/pixie-hollow/membership/tracker.xml /fairies/pixie-hollow/membership/stringtables/* /fairies/pixie-hollow/membership/*.swf
+}
+handle @acctmgmt {
+        uri strip_prefix /fairies/pixie-hollow/membership
+        rewrite * /franchise/fairies/pixie-hollow/ramp/accountmanagement{uri}
+        file_server
+}
+
 file_server
 
 @swf {
