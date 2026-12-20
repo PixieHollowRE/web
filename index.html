@@ -41,42 +41,7 @@
 		head.js({ plugin: PATH.CDN + '/pixie-hollow/js/plugin.js' }, function() {
 			window.fairies = new Fairies();
 			fairies.API = new API();
-			fairies.miniManager = new MiniManager({
-				selectors: {
-					loginForm: '#login-form',
-					login: '#login-form .submit-button',
-					loginPopup: '.popup-manager',
-					promo: '.popup-promo',
-					content: '.popup-manager .popup-info',
-					selectFairy: '.popup-manager .popup-info .fairy',
-					playFairy: '.popup-manager .popup-info .button-game',
-					pixiePage: '.popup-manager .popup-info .button-pixie-page',
-					createFairy: '.popup-manager .popup-info .button-create',
-					deleteFairy: '.popup-manager .popup-info .fairy .delete-fairy',
-					loader: 'mini-manager-loader',
-					loaderContainer: '.popup-manager .popup-info .loader-container'
-				},
-				calls: {
-					login: PATH.SSLAPI + '/AccountLoginRequest',
-					deleteFairy: PATH.SSLAPI + '/FairiesDeleteFairyRequest',
-					game: 'live.html',
-					pixiePage: 'pixie-pages/index.html',
-					createFairy: 'create.html',
-					renderer: PATH.renderer + '/render/',
-					signup: PATH.SSLRoot + '/pixie-hollow/membership/registration.html',
-					purchase: PATH.SSLRoot + '/pixie-hollow/membership/purchase.html',
-					membershipInfo: PATH.root + '/pixie-hollow/membership/',
-					loyaltyXML: PATH.CDN + '/pixie-hollow/xml/loyalty.xml',
-					loyaltySWF: PATH.CDN + '/pixie-hollow/swf/loyalty.swf',
-					loaderSWF: PATH.CDN + '/pixie-hollow/swf/loader.swf',
-					membershipIcon: PATH.CDN + '/pixie-hollow/img/content/mini-manager/icon.membership.png',
-					pixiePostingText: PATH.CDN + '/pixie-hollow/img/content/mini-manager/pixie-posting-text.png'
-				},
-				promos: {
-					chooseAFairy: PATH.CDN + '/pixie-hollow/img/publishing/mini-manager/promo.choose-fairy.jpg',
-					login: PATH.CDN + '/pixie-hollow/img/publishing/mini-manager/promo.login.jpg'
-				}
-			});
+			fairies.miniManager = new MiniManager();
 			fairies.popup = new Popup();
 
 			fairies.API.listen('whoAmI', function() { fairies.API.openMiniManager(); });

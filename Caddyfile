@@ -6,6 +6,8 @@ reverse_proxy /commerce/* 127.0.0.1:8013
 
 redir /franchise/fairies/pixie-hollow/create/ /create.html permanent
 redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
+redir /fairies/pixie-hollow/create/ /create.html permanent
+redir /fairies/pixie-hollow/game/ /live.html permanent
 
 @templated_xml {
         path /xml/environ.xml /xml/panels/shopPanel.xml
@@ -13,6 +15,8 @@ redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
 templates @templated_xml {
         mime text/xml application/xml text/plain
 }
+rewrite /fairies/pixie-hollow/membership/dname.html /franchise/fairies/pixie-hollow/membership/dname.html
+
 @acctmgmt {
         path /fairies/pixie-hollow/membership/boot_main_app.xml /fairies/pixie-hollow/membership/registration.xml /fairies/pixie-hollow/membership/states.xml /fairies/pixie-hollow/membership/countries.xml /fairies/pixie-hollow/membership/tracker.xml /fairies/pixie-hollow/membership/stringtables/* /fairies/pixie-hollow/membership/*.swf
 }
