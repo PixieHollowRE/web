@@ -6210,7 +6210,7 @@ var API = function (h) {
       case "whoAmI":
         if (
           m.isLoggedIn() &&
-          $.inArray(location.href, [
+          $.inArray(location.pathname, [
             s.calls.contactCs,
             s.calls.dName,
             s.calls.cardExpiration,
@@ -6222,21 +6222,17 @@ var API = function (h) {
             return;
           }
           if (m.getNotice("contactCs") && $.cookie("ph-contactCs") === null) {
-            $.cookie("ph-contactCs", new Date().valueOf(), {
-              domain: ".go.com",
-            });
+            $.cookie("ph-contactCs", new Date().valueOf(), { path: "/" });
             top.location.href = s.calls.contactCs;
             return;
           }
           if (m.getNotice("dName") && $.cookie("ph-dName") === null) {
-            $.cookie("ph-dName", new Date().valueOf(), { domain: ".go.com" });
+            $.cookie("ph-dName", new Date().valueOf(), { path: "/" });
             top.location.href = s.calls.dName;
             return;
           }
           if (m.getNotice("gameCard") && $.cookie("ph-gameCard") === null) {
-            $.cookie("ph-gameCard", new Date().valueOf(), {
-              domain: ".go.com",
-            });
+            $.cookie("ph-gameCard", new Date().valueOf(), { path: "/" });
             top.location.href = s.calls.cardExpiration;
             return;
           }
