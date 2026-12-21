@@ -1,4 +1,4 @@
-127.0.0.1:80
+127.0.0.1:80, localhost:80
 
 reverse_proxy /fairies/api/* 127.0.0.1:8013
 reverse_proxy /dxd/* 127.0.0.1:8013
