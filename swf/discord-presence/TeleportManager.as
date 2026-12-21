@@ -247,26 +247,26 @@ package com.disney.fairies.managers
             case MMOConstants.ZONE_TYPE_GAME:
                if(param2)
                {
-                  _loc3_ = this.zoneAssetConfig.copy["gameName" + param1 % 1000 + "Short"];
+                  _loc3_ = this.zoneAssetConfig.child("copy")[0]["gameName" + param1 % 1000 + "Short"];
                }
                else
                {
-                  _loc3_ = this.zoneAssetConfig.copy["gameName" + param1 % 1000];
+                  _loc3_ = this.zoneAssetConfig.child("copy")[0]["gameName" + param1 % 1000];
                }
                if(_loc3_ == "")
                {
-                  _loc3_ = this.zoneAssetConfig.copy["temporaryPhraseForGames"];
+                  _loc3_ = this.zoneAssetConfig.child("copy")[0]["temporaryPhraseForGames"];
                }
                break;
             case MMOConstants.ZONE_TYPE_CRAFTING:
-               _loc3_ = this.zoneAssetConfig.copy["craftName" + param1 % 100000];
+               _loc3_ = this.zoneAssetConfig.child("copy")[0]["craftName" + param1 % 100000];
                if(_loc3_ == "")
                {
-                  _loc3_ = this.zoneAssetConfig.copy["temporaryPhraseForCrafts"];
+                  _loc3_ = this.zoneAssetConfig.child("copy")[0]["temporaryPhraseForCrafts"];
                }
                break;
             default:
-               _loc3_ = this.zoneAssetConfig.copy["zoneName" + param1];
+               _loc3_ = this.zoneAssetConfig.child("copy")[0]["zoneName" + param1];
          }
          return _loc3_;
       }
@@ -1033,7 +1033,7 @@ package com.disney.fairies.managers
          if(Boolean(adventures.length()) && Boolean(adventures.attribute("wildernessId").length()))
          {
             wildernessId = int(adventures[0].@wildernessId);
-            name = this.zoneAssetConfig.copy["wilderness" + wildernessId];
+            name = this.zoneAssetConfig.child("copy")[0]["wilderness" + wildernessId];
          }
          return name;
       }
