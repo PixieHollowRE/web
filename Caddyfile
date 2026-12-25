@@ -4,6 +4,14 @@ reverse_proxy /fairies/api/* 127.0.0.1:8013
 reverse_proxy /dxd/* 127.0.0.1:8013
 reverse_proxy /commerce/* 127.0.0.1:8013
 
+@pixiehollow_game {
+        path /pixiehollow/game/publish/* /pixiehollow/game/xml/*
+}
+handle @pixiehollow_game {
+        uri strip_prefix /pixiehollow/game
+        file_server
+}
+
 redir /franchise/fairies/pixie-hollow/create/ /create.html permanent
 redir /franchise/fairies/pixie-hollow/game/ /live.html permanent
 redir /fairies/pixie-hollow/create/ /create.html permanent

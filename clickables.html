@@ -20,30 +20,30 @@
 		<meta http-equiv="PICS-Label" content='' />		
 	
 	
-	<style type="text/css">@import url(http://a.disney.go.com/fairies/pixiehollow/css/styles.css);</style>
-	<script type="text/javascript" src="http://a.disney.go.com/fairies/pixiehollow/js/library.js"></script>
-	<script type="text/javascript" src="http://a.disney.go.com/detect/scripts/master_flash_light.js"></script>
-	<script type="text/javascript" src="http://a.disney.go.com/fairies/pixiehollow/js/javascripts.js"></script>
-	<script type="text/javascript" src="http://a.disney.go.com/fairies/pixiehollow/js/breadcrumb.js"></script>
+	<style type="text/css">@import url(fairies/pixiehollow/css/styles.css);</style>
+	<script type="text/javascript" src="fairies/pixiehollow/js/library.js"></script>
+	<script type="text/javascript" src="master_flash_light.js"></script>
+	<script type="text/javascript" src="javascripts.js"></script>
+	<script type="text/javascript" src="breadcrumb.js"></script>
 	<script type="text/javascript" src="fairies_framework.js"></script>
 	<script type="text/javascript" src="environment.js"></script>
 
 
 	<script type="text/javascript" src="swfobject.js"></script>
 	<script type="text/javascript" src="fairies_framework.js"></script>
-	<script type="text/javascript" src="http://a.disney.go.com/javascript/querypal.js"></script>
+	<script type="text/javascript" src="javascript/querypal.js"></script>
 
 		
 		<!-- InstanceEndEditable -->
 		<!-- URL Image code -->
-		<link rel="icon" href="http://a.disney.go.com/fairies/wings.ico" type="image/x-icon" />
-		<link rel="shortcut icon" href="http://a.disney.go.com/fairies/wings.ico" type="image/x-icon" />
+		<link rel="icon" href="wings.ico" type="image/x-icon" />
+		<link rel="shortcut icon" href="wings.ico" type="image/x-icon" />
 
 
 
 
 <script type="text/javascript">
-	 DetectFlash("10","http://disney.go.com/fairies/pixiehollow/flashupgrade.html");
+	 DetectFlash("10","flashupgrade.html");
 </script>
 
 <script type="text/javascript">
@@ -71,8 +71,8 @@
 
 	<!-- Chrome -->
 	<div id="chrome" align="center">
-		<script type="text/javascript" src="http://a.disney.go.com/fairies/pixiehollow/js/breadcrumb.js"></script>
-		<script type="text/javascript" src="http://ahome.disney.go.com/globalelements/chrome.js?chromeStyle=darkGray"></script>
+		<script type="text/javascript" src="breadcrumb.js"></script>
+		<!-- <script type="text/javascript" src="chrome.js?chromeStyle=darkGray"></script> -->
 	</div>
 		<!-- **** EMS MESSAGING **** -->
 	<div id="emsg">
@@ -94,6 +94,7 @@
 					initialContent = channel+".xml"
 				}
 				var varSwfPath = baseSwfPath+"swf/container.swf"
+				var var_html_environment = "";
 
 				var flashvars = {};
 				if (sessiontoken != null){
