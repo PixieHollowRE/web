@@ -1,0 +1,14 @@
+CLK_BASE_URL=https://apps.pixiehollow.go.com/fairies/api/
+CLK_REPORTING_URL=http://w88.go.com/b/ss/wdgdolpih,wdgdsec/1/%s?D=..&gn=dgame:fai:pixiehollow:clickables:pc:%s&c1=fai&c2=..SWID&c14=dgame&h1=pixiehollow:clickables&c11=fai&c4=clickables
+CLK_FAQ_URL=http://pixiehollow.go.com/clickables.html?page=faq
+CLK_RECOVER_PASSWORD_URL=https://register.go.com/global/fairies/recoverPassword?affiliateName=Disney_Fairies&appRedirect=http%3A%2F%2F.pixiehollow.go.com
+CLK_RECOVER_ACCOUNT_ID_URL=https://register.go.com/global/fairies/recoverMemberNames?affiliateName=Disney_Fairies&appRedirect=http%3A%2F%2F.pixiehollow.go.com
+CLK_REGISTER_BASE_URL=http://disney.go.com/fairies/pixiehollow/registration?iscapp=true
+CLK_BANNED_ACCOUNT_URL=https://apps.dxd.go.com/dxd/guestservices/your_account/account_hold?bannedUsername=
+CLK_CREATE_FAIRY_URL=http://pixiehollow.go.com/create.html
+CLK_PRINT_GAME_COVER_URL=http://pixiehollow.go.com/clickables.html?page=portrait
+CLK_WEBSITE_BASE_URL=http://a.dolimg.com/pixiehollow/game/
+CLK_FLY_TO_PIXIE_HOLLOW_URL=http://pixiehollow.go.com/index.html?1=1
+CLK_VIEW_CHARMS_URL=http://pixiehollow.go.com/clickables.html?page=charms&iscapp=true
+CLK_INSTALL_FLASH_URL=http://disney.go.com/home/html/index.html?flash=false
+CLK_PATCHER_BASE_URL=http://a.dolimg.com/pixiehollow/game/clickables/english/
